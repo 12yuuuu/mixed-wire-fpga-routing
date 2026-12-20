@@ -1,0 +1,6 @@
+__pycache__/
+.DS_Store
+results/check*.csv
+results/tables.tex
+results/part1_quicklook.png
+*.blif
